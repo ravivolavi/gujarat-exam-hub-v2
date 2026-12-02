@@ -1,0 +1,2 @@
+import { FileText, Search } from "lucide-react";
+export default function Papers(){return <div className="page-shell container"><div className="page-intro"><span className="kicker">PREVIOUS YEAR PAPERS</span><h1>જૂનાં પ્રશ્નપત્રો</h1><p>જૂના પેપર અને Answer Key માટેનું વિભાગ.</p></div><div className="notice"><FileText/><div><b>પેપર લાઇબ્રેરી તૈયાર થઈ રહી છે</b><p>અહીં પેપર ઉમેરતી વખતે પરીક્ષા, વર્ષ, શિફ્ટ અને સત્તાવાર સ્ત્રોત દર્શાવવામાં આવશે. હાલ કોઈ નકલી Download લિંક આપવામાં આવતી નથી.</p></div></div></div>}

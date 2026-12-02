@@ -1,0 +1,2 @@
+import { Newspaper, CalendarDays } from "lucide-react";
+export default function CurrentAffairs(){return <div className="page-shell container"><div className="page-intro"><span className="kicker">DAILY UPDATES</span><h1>Daily Current Affairs</h1><p>ગુજરાત, ભારત અને વિશ્વના પરીક્ષાલક્ષી વર્તમાન પ્રવાહો.</p></div><div className="notice"><CalendarDays/><div><b>દૈનિક અપડેટ વિભાગ</b><p>તારીખ અને વિશ્વસનીય સ્ત્રોત સાથે ચકાસેલા Current Affairs અહીં પ્રકાશિત કરવામાં આવશે. હાલ કોઈ અચકાસેલી માહિતી દર્શાવવામાં આવતી નથી.</p></div></div></div>}
